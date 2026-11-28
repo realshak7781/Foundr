@@ -1,0 +1,601 @@
+[
+  {
+    "id": "kutlerri-ai",
+    "contacts": [
+      {
+        "email": "kiran.rana@kutlerri.ai",
+        "label": "Kiran Bikash Rana (CEO)"
+      },
+      {
+        "email": "careers@kutlerri.ai",
+        "label": "General / Hiring"
+      }
+    ],
+    "company": "Kutlerri.ai",
+    "domain": "NONE",
+    "type": "AI Agents for Restaurant Ops (Catering & Costs)",
+    "location": "US HQ + Bhubaneswar Hub",
+    "remotePolicy": "(In-office)",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "froncort-ai",
+    "contacts": [
+      {
+        "email": "ujjwal.rao@froncort.ai",
+        "label": "Dr. Ujjwal Rao (Founder & CEO)"
+      },
+      {
+        "email": "info@froncort.ai",
+        "label": "General"
+      }
+    ],
+    "company": "Froncort.AI",
+    "domain": "froncort.ai",
+    "type": "Healthcare AI & Geospatial Surveillance",
+    "location": "Pune, India",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "misteo",
+    "contacts": [
+      {
+        "email": "samuel@misteo.co",
+        "label": "Samuel John (Founder & CEO)"
+      },
+      {
+        "email": "info@misteo.co",
+        "label": "General"
+      }
+    ],
+    "company": "mistEO",
+    "domain": "misteo.co",
+    "type": "Climate & Weather Intelligence (CDI)",
+    "location": "Unknown",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "clinics-on-cloud",
+    "contacts": [
+      {
+        "email": "abhay@clinicsoncloud.com",
+        "label": "Abhay Agarwal (Founder & CEO)"
+      },
+      {
+        "email": "contact@clinicsoncloud.com",
+        "label": "General"
+      }
+    ],
+    "company": "Clinics On Cloud",
+    "domain": "clinicsoncloud.com",
+    "type": "HealthTech & Connected Health ATMs",
+    "location": "Pune & UAE",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "peppermint-robotics",
+    "contacts": [
+      {
+        "email": "runal@peppermintrobotics.com",
+        "label": "Runal Dahiwade (Founder & CEO)"
+      },
+      {
+        "email": "info@peppermintrobotics.com",
+        "label": "General"
+      }
+    ],
+    "company": "Peppermint Robotics",
+    "domain": "peppermintrobotics.com",
+    "type": "Autonomous Service & Material Handling Robots",
+    "location": "Pune & US",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "altm",
+    "contacts": [
+      {
+        "email": "apoorv@altm.bio",
+        "label": "Apoorv Garg (CEO)"
+      },
+      {
+        "email": "info@altm.bio",
+        "label": "General"
+      }
+    ],
+    "company": "altM",
+    "domain": "altm.bio",
+    "type": "Cleantech & Biomaterials Engineering",
+    "location": "Bengaluru",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "two-point-o-capital",
+    "contacts": [
+      {
+        "email": "archit@twopointo.capital",
+        "label": "Archit Mehrotra"
+      },
+      {
+        "email": "contact@twopointo.capital",
+        "label": "General"
+      }
+    ],
+    "company": "Two Point O Capital",
+    "domain": "twopointo.capital",
+    "type": "Climate FinTech & B2B Clean Energy Lending",
+    "location": "Gurugram",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "powerup-money",
+    "contacts": [
+      {
+        "email": "jindalprateek87@gmail.com",
+        "label": "Prateek Jindal (Founder & CEO)"
+      },
+      {
+        "email": "prateek.jindal@powerup.money",
+        "label": "Prateek Jindal (Founder & CEO)"
+      },
+      {
+        "email": "hello@powerup.money",
+        "label": "General"
+      }
+    ],
+    "company": "PowerUp Money",
+    "domain": "powerup.money",
+    "type": "B2C WealthTech & AI Wealth Coach",
+    "location": "India",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "cosmoserve-space",
+    "contacts": [
+      {
+        "email": "chiran@cosmoserve.space",
+        "label": "Dr. Chiranjeevi Phanindra B (Founder & CEO)"
+      },
+      {
+        "email": "contact@cosmoserve.space",
+        "label": "General"
+      }
+    ],
+    "company": "Cosmoserve Space",
+    "domain": "cosmoserve.space",
+    "type": "SpaceTech, Robotics & Active Debris Removal",
+    "location": "Hyderabad",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "ottonomy-io",
+    "contacts": [
+      {
+        "email": "rvijay@ottonomy.io",
+        "label": "Ritukar Vijay (Co-Founder & CEO)"
+      },
+      {
+        "email": "hardik.sharma@ottonomy.io",
+        "label": "Lead Engg"
+      },
+      {
+        "email": "sharma.hardik.jecrc@gmail.com",
+        "label": "Employee"
+      },
+      {
+        "email": "paurush.rajput@ottonomy.io",
+        "label": "Employee"
+      }
+    ],
+    "company": "Ottonomy.IO",
+    "domain": "ottonomy.io",
+    "type": "Autonomous Delivery Robots & Contextual AI",
+    "location": "US HQ + Noida Engineering Hub",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "onestack",
+    "contacts": [
+      {
+        "email": "amit@onestack.in",
+        "label": "Amit Kapoor (Founder & CEO)"
+      },
+      {
+        "email": "mail@onestack.in",
+        "label": "General"
+      }
+    ],
+    "company": "OneStack",
+    "domain": "onestack.in",
+    "type": "Core Digital Banking Infrastructure & FinTech SaaS",
+    "location": "Gurugram, Delhi-NCR",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "championeffect-inc",
+    "contacts": [
+      {
+        "email": "kevin@championeffect.com",
+        "label": "Kevin Law (ex-Cambly CTO)"
+      },
+      {
+        "email": "emre@championeffect.com",
+        "label": "Emre Simdi (ex-Cambly GTM)"
+      }
+    ],
+    "company": "ChampionEffect Inc.",
+    "domain": "championeffect.com",
+    "type": "Enterprise AI Coach & Workplace Learning (YC F26)",
+    "location": "San Francisco",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "runsurf",
+    "contacts": [
+      {
+        "email": "jayaprakash@runsurf.co",
+        "label": "Jaya Prakash Peddineni (CEO)"
+      },
+      {
+        "email": "jayap@runsurf.co",
+        "label": "Jaya Prakash Peddineni (CEO)"
+      },
+      {
+        "email": "samuel@runsurf.co",
+        "label": "Samuel Preetham (Hiring)"
+      },
+      {
+        "email": "imran.h@runsurf.co",
+        "label": "Employee"
+      }
+    ],
+    "company": "Runsurf",
+    "domain": "runsurf.co",
+    "type": "FinTech, AI Payroll & Business Banking SaaS",
+    "location": "Hyderabad",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "moengage",
+    "contacts": [
+      {
+        "email": "raviteja@moengage.com",
+        "label": "Raviteja Dodda (CEO)"
+      },
+      {
+        "email": "yashwanth@moengage.com",
+        "label": "Yashwanth Kumar (CTO)"
+      },
+      {
+        "email": "hello@moengage.com",
+        "label": "General"
+      }
+    ],
+    "company": "MoEngage",
+    "domain": "moengage.com",
+    "type": "Customer Engagement Analytics, SaaS",
+    "location": "Bengaluru",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "clevertap",
+    "contacts": [
+      {
+        "email": "sunil@clevertap.com",
+        "label": "Sunil Thomas (CEO)"
+      },
+      {
+        "email": "anand@clevertap.com",
+        "label": "Anand Jain (CMO)"
+      },
+      {
+        "email": "suresh@clevertap.com",
+        "label": "Suresh Kondamudi (CTO)"
+      },
+      {
+        "email": "contact@clevertap.com",
+        "label": "General"
+      }
+    ],
+    "company": "CleverTap",
+    "domain": "clevertap.com",
+    "type": "Customer Data Platform, Retention Analytics",
+    "location": "Bengaluru",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "nablon-ai",
+    "contacts": [
+      {
+        "email": "sagar@nablon.ai",
+        "label": "Sagar Balan (CEO)"
+      },
+      {
+        "email": "hello@nablon.ai",
+        "label": "General"
+      }
+    ],
+    "company": "Nablon AI",
+    "domain": "nablon.ai",
+    "type": "Frontier AI Systems for Enterprise Workflows (CPG, Banking, MedTech, Industrial)",
+    "location": "Bangalore",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "uniphore",
+    "contacts": [
+      {
+        "email": "umesh@uniphore.com",
+        "label": "Umesh Sachdev (Co-Founder & CEO)"
+      },
+      {
+        "email": "info@uniphore.com",
+        "label": "General"
+      },
+      {
+        "email": "hrsupport@uniphore.com",
+        "label": "HR Support"
+      },
+      {
+        "email": "praseeth.vm@uniphore.com",
+        "label": "Employee"
+      },
+      {
+        "email": "beth.kaufman@uniphore.com",
+        "label": "Employee"
+      }
+    ],
+    "company": "Uniphore",
+    "domain": "uniphore.com",
+    "type": "Enterprise Business AI, Conversational AI & Data/AI Orchestration",
+    "location": "Palo Alto HQ + Chennai & Bengaluru offices",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "satleo-labs",
+    "contacts": [
+      {
+        "email": "shravan@satleolabs.com",
+        "label": "Shravan Singh Bhati (Co-Founder & CEO)"
+      },
+      {
+        "email": "shravanbhati@gmail.com",
+        "label": "Shravan Singh Bhati (Co-Founder & CEO)"
+      },
+      {
+        "email": "ranendu@satleolabs.com",
+        "label": "Dr. Ranendu Ghosh (Co-Founder & CTO, ex-ISRO)"
+      },
+      {
+        "email": "nisha@satleolabs.com",
+        "label": "Employee"
+      },
+      {
+        "email": "info@satleolabs.com",
+        "label": "General"
+      }
+    ],
+    "company": "SatLeo Labs",
+    "domain": "satleolabs.com",
+    "type": "SpaceTech, Thermal Imaging Satellites & Geospatial AI",
+    "location": "Ahmedabad HQ",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "qosmic",
+    "contacts": [
+      {
+        "email": "shrey@qosmic.space",
+        "label": "Shreyaans Jain (Founder & CEO)"
+      },
+      {
+        "email": "rohit@qosmic.space",
+        "label": "Dr. Rohit Ramakrishnan (Co-Founder & CTO)"
+      },
+      {
+        "email": "aloke@qosmic.space",
+        "label": "Prof. Aloke Kumar (Co-Founder / IISc Faculty Advisor)"
+      },
+      {
+        "email": "alokek@gmail.com",
+        "label": "Prof. Aloke Kumar (Co-Founder / IISc Faculty Advisor)"
+      },
+      {
+        "email": "sharma@iisc.ac.in",
+        "label": "Researcher"
+      },
+      {
+        "email": "careers@qosmic.space",
+        "label": "Careers"
+      },
+      {
+        "email": "team@qosmic.space",
+        "label": "Team"
+      }
+    ],
+    "company": "QOSMIC",
+    "domain": "qosmic.space",
+    "type": "SpaceTech, Optical Ground Stations (ARGUS) & Satellite Laser Comms (ZAPHOD)",
+    "location": "Bengaluru HQ (ARTPARK/IISc)",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "neysa",
+    "contacts": [
+      {
+        "email": "anuradha.bansal@neysa.ai",
+        "label": "Employee"
+      },
+      {
+        "email": "anubnsl@gmail.com",
+        "label": "Employee"
+      },
+      {
+        "email": "arpita.singh@neysa.ai",
+        "label": "Employee"
+      },
+      {
+        "email": "poorva.bhatt@neysa.ai",
+        "label": "Employee"
+      },
+      {
+        "email": "hello@neysa.ai",
+        "label": "General"
+      }
+    ],
+    "company": "Neysa",
+    "domain": "neysa.ai",
+    "type": "Sovereign AI Acceleration Cloud, GPUaaS (Velocis) & AI Security (Aegis)",
+    "location": "Mumbai HQ + Bengaluru & Chennai",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "clairva",
+    "contacts": [
+      {
+        "email": "sunil.nair@clairva.ai",
+        "label": "Sunil Nair (Co-Founder, Investments & BD)"
+      },
+      {
+        "email": "sabari@clairva.ai",
+        "label": "Sabari Raju (Co-Founder & CTO)"
+      },
+      {
+        "email": "sabariraju@gmail.com",
+        "label": "Sabari Raju (Co-Founder & CTO)"
+      },
+      {
+        "email": "dushyant@clairva.ai",
+        "label": "Dushyant Verma (Co-Founder & COO)"
+      },
+      {
+        "email": "dushyant.prakash@gmail.com",
+        "label": "Dushyant Verma (Co-Founder & COO)"
+      },
+      {
+        "email": "amit.parashar@clairva.ai",
+        "label": "Amit Parashar (Co-Founder & VP, Data Strategy)"
+      },
+      {
+        "email": "hello@clairva.ai",
+        "label": "General"
+      }
+    ],
+    "company": "Clairva",
+    "domain": "clairva.ai",
+    "type": "Licensed Multimodal Data Infrastructure & AI Training Datasets (World Models, Embodied AI & Robotics)",
+    "location": "Singapore HQ (team across Singapore & Australia)",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "data-sutram",
+    "contacts": [
+      {
+        "email": "aisik@datasutram.com",
+        "label": "Aisik Paul (Co-Founder & CTO)"
+      },
+      {
+        "email": "founders@datasutram.com",
+        "label": "Founders"
+      },
+      {
+        "email": "hello@datasutram.com",
+        "label": "General"
+      }
+    ],
+    "company": "Data Sutram",
+    "domain": "datasutram.ai",
+    "type": "Enterprise AI Trust Platform, Fraud & Risk Analytics (Alternative Data & Agentic Workflows / RegTech)",
+    "location": "Mumbai HQ",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "cekura",
+    "contacts": [
+      {
+        "email": "sidhant@cekura.ai",
+        "label": "Sidhant Kabra (Co-Founder & President)"
+      },
+      {
+        "email": "shashij@cekura.ai",
+        "label": "Shashij Gupta (Co-Founder & CTO)"
+      },
+      {
+        "email": "founders@cekura.ai",
+        "label": "Founders"
+      },
+      {
+        "email": "janhvi@cekura.ai",
+        "label": "Employee"
+      },
+      {
+        "email": "umer@cekura.ai",
+        "label": "Employee"
+      }
+    ],
+    "company": "Cekura (YC F24, formerly Vocera)",
+    "domain": "cekura.ai",
+    "type": "Voice AI & Chat AI Agent Testing, Evals, Red-Teaming & Observability",
+    "location": "SF HQ + Bengaluru Hub",
+    "remotePolicy": "In-person",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "peakflo",
+    "contacts": [
+      {
+        "email": "saurabh@peakflo.co",
+        "label": "Saurabh Chauhan (Co-Founder & CEO)"
+      },
+      {
+        "email": "mrinal.bhatt@peakflo.co",
+        "label": "Employee"
+      },
+      {
+        "email": "info@peakflo.co",
+        "label": "General"
+      }
+    ],
+    "company": "Peakflo (YC W22)",
+    "domain": "peakflo.co",
+    "type": "Agentic Workflows & AI Back-Office / Finance Operations Automation (AP/AR, Invoice-to-Cash, Procure-to-Pay)",
+    "location": "Singapore HQ (distributed India/SEA team)",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "physarum",
+    "contacts": [
+      {
+        "email": "gaurav.aithmia@physarum.ai",
+        "label": "Gaurav Aithmia (Founder & CEO)"
+      }
+    ],
+    "company": "Physarum",
+    "domain": "physarum.ai",
+    "type": "Enterprise AI/ML Platform, No-Code MLOps, Real-Time Streaming Pipelines & Agentic AI Infra",
+    "location": "Whitefield, Bengaluru HQ",
+    "remotePolicy": "In-office",
+    "experienceRequired": "0-1 YOE"
+  }
+]
