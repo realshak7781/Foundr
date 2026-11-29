@@ -41,10 +41,22 @@ const TYPE_BADGE_STYLES: Record<string, string> = {
 
 function getTypeBadgeClasses(type: string): string {
   const normalized = type.trim().toLowerCase()
-  return (
-    TYPE_BADGE_STYLES[normalized] ??
-    'bg-zinc-100 text-zinc-700 border-zinc-200'
-  )
+  if (TYPE_BADGE_STYLES[normalized]) {
+    return TYPE_BADGE_STYLES[normalized]
+  }
+  if (/ai|ml|intelligence|agent/.test(normalized)) {
+    return 'bg-emerald-50 text-emerald-700 border-emerald-200'
+  }
+  if (/fintech|pay|bank|wealth|lending/.test(normalized)) {
+    return 'bg-sky-50 text-sky-700 border-sky-200'
+  }
+  if (/health|bio|climate|clean|space|robot/.test(normalized)) {
+    return 'bg-purple-50 text-purple-700 border-purple-200'
+  }
+  if (/saas|data|analytics|platform|enterprise/.test(normalized)) {
+    return 'bg-amber-50 text-amber-700 border-amber-200'
+  }
+  return 'bg-[#FAFAFA] text-[#3F3F46] border-[#E4E4E7]'
 }
 
 function FunnelIcon({ active }: { active: boolean }) {
@@ -229,7 +241,7 @@ export function Directory() {
           )}
         </div>
 
-        <div className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl border border-[#D4D4D8] bg-white shadow-sm">
+        <div className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-xl border border-[#D4D4D8] bg-white">
           <div className="directory-scroll flex-1 overflow-auto">
             <table className="w-full min-w-[1000px] border-separate border-spacing-0 text-left">
               <thead
@@ -262,7 +274,7 @@ export function Directory() {
                         </button>
 
                         {isOpen && (
-                          <div className="absolute top-full left-4 z-20 mt-1 w-56 rounded-lg border border-[#D4D4D8] bg-white p-2.5 shadow-lg">
+                          <div className="absolute top-full left-4 z-20 mt-1 w-56 rounded-xl border border-[#D4D4D8] bg-white p-2.5">
                             {col.filterableMode === 'text' ? (
                               <input
                                 type="search"
@@ -388,20 +400,27 @@ export function Directory() {
                         <div className="text-[13px] font-medium text-[#111111]">
                           {entry.company}
                         </div>
-                        <a
-                          href={`https://${entry.domain}`}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="mt-0.5 inline-block font-mono text-[12px] text-[#737373] underline-offset-2 hover:text-[#111111] hover:underline"
-                        >
-                          {entry.domain}
-                        </a>
+                        {entry.domain &&
+                        entry.domain.trim().toUpperCase() !== 'NONE' ? (
+                          <a
+                            href={`https://${entry.domain}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-0.5 inline-block font-mono text-[12px] text-[#737373] underline-offset-2 hover:text-[#111111] hover:underline"
+                          >
+                            {entry.domain}
+                          </a>
+                        ) : (
+                          <span className="mt-0.5 inline-block font-mono text-[11px] text-[#737373]">
+                            —
+                          </span>
+                        )}
                       </td>
 
                       <td className="px-5 py-4">
                         {entry.type ? (
                           <span
-                            className={`inline-flex items-center rounded-full border px-2.5 py-0.5 text-[11px] font-medium whitespace-nowrap ${getTypeBadgeClasses(
+                            className={`inline-flex max-w-[220px] items-center rounded-xl border px-2.5 py-0.5 text-[11px] font-medium leading-snug ${getTypeBadgeClasses(
                               entry.type,
                             )}`}
                           >

@@ -39,7 +39,7 @@ export function CtaBanner({
             Tradition Job Board are Dead. But Should we stop applying?
           </Heading>
 
-          <p className="mt-4 text-sm leading-relaxed text-[#52525B]">
+          <p className="mt-4 text-[13px] leading-relaxed text-[#52525B]">
             Reach Founders directly.......
           </p>
 
@@ -52,7 +52,7 @@ export function CtaBanner({
                   onCtaClick()
                 }
               }}
-              className="inline-flex items-center justify-center rounded-full bg-[#111111] px-5 py-3 text-[13px] font-medium whitespace-nowrap text-white transition-all duration-150 hover:bg-[#27272A] hover:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111] sm:px-7 sm:text-sm"
+              className="inline-flex items-center justify-center rounded-full bg-[#111111] px-5 py-3 text-[13px] font-medium whitespace-nowrap text-white transition-colors duration-150 hover:bg-[#27272A] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111] sm:px-7"
             >
               Shut up and show me the Founder emails
             </a>

@@ -106,7 +106,7 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
         }}
         className="fixed inset-0 z-50 flex items-center justify-center bg-black/25 p-4 backdrop-blur-sm"
       >
-        <div className="directory-scroll relative max-h-[88vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-[#D4D4D8] bg-white p-6 shadow-xl md:p-8">
+        <div className="directory-scroll relative max-h-[88vh] w-full max-w-4xl overflow-y-auto rounded-2xl border border-[#D4D4D8] bg-white p-6 md:p-8">
           <div className="mb-6 flex items-start justify-between gap-4">
             <div>
               <h2
@@ -115,7 +115,7 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
               >
                 Proven Cold Email Templates
               </h2>
-              <p className="mt-1 text-xs text-[#737373]">
+              <p className="mt-1 font-mono text-[12px] text-[#737373]">
                 Real emails that got replies from founders. Click copy and swap
                 the [brackets].
               </p>
@@ -125,7 +125,7 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
               type="button"
               onClick={onClose}
               aria-label="Close templates modal"
-              className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-lg border border-[#E4E4E7] bg-white text-base leading-none text-[#111111] transition-colors hover:border-[#111111] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111]"
+              className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-[#E4E4E7] bg-white text-base leading-none text-[#111111] transition-colors hover:border-[#111111] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111]"
             >
               ×
             </button>
@@ -159,12 +159,12 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
                         type="button"
                         onClick={() => setZoomedTemplate(template)}
                         aria-label={`Zoom ${template.title} screenshot`}
-                        className="group relative cursor-zoom-in rounded-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111]"
+                        className="group relative cursor-zoom-in rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111111]"
                       >
                         <img
                           src={template.image}
                           alt={`${template.title} — ${template.badge}`}
-                          className="max-h-64 w-auto rounded-lg border border-[#E4E4E7] object-contain shadow-xs transition-transform duration-150 group-hover:scale-[1.01]"
+                          className="max-h-64 w-auto rounded-xl border border-[#E4E4E7] object-contain transition-transform duration-150 group-hover:scale-[1.01]"
                         />
                       </button>
                     </div>
@@ -182,10 +182,10 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
                           }))
                         }
                         rows={9}
-                        className="directory-scroll w-full resize-y rounded-lg border border-[#E4E4E7] bg-[#FAFAFA] p-3 font-mono text-[12px] leading-relaxed text-[#3F3F46] focus:border-[#111111] focus:outline-none"
+                        className="directory-scroll w-full resize-y rounded-xl border border-[#E4E4E7] bg-[#FAFAFA] p-3 font-mono text-[12px] leading-relaxed text-[#3F3F46] focus:border-[#111111] focus:outline-none"
                       />
                     ) : (
-                      <div className="directory-scroll max-h-36 overflow-y-auto rounded-lg border border-[#E4E4E7] bg-[#FAFAFA] p-3 font-mono text-[12px] leading-relaxed whitespace-pre-line text-[#3F3F46]">
+                      <div className="directory-scroll max-h-36 overflow-y-auto rounded-xl border border-[#E4E4E7] bg-[#FAFAFA] p-3 font-mono text-[12px] leading-relaxed whitespace-pre-line text-[#3F3F46]">
                         {currentText}
                       </div>
                     )}
@@ -235,14 +235,14 @@ export function TemplatesModal({ isOpen, onClose }: TemplatesModalProps) {
               type="button"
               onClick={() => setZoomedTemplate(null)}
               aria-label="Close zoomed screenshot"
-              className="absolute -top-3 -right-3 inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#E4E4E7] bg-white text-base font-medium text-[#111111] shadow-md transition-colors hover:border-[#111111] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+              className="absolute -top-3 -right-3 inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#D4D4D8] bg-white text-base font-medium text-[#111111] transition-colors hover:border-[#111111] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               ×
             </button>
             <img
               src={zoomedTemplate.image}
               alt={`${zoomedTemplate.title} — ${zoomedTemplate.badge}`}
-              className="max-h-[88vh] w-auto rounded-xl border border-white/20 object-contain shadow-2xl"
+              className="max-h-[88vh] w-auto rounded-2xl border border-[#D4D4D8] object-contain"
             />
           </div>
         </div>

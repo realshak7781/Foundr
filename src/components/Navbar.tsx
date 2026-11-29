@@ -1,4 +1,6 @@
 export interface NavbarProps {
+  /** Active view used to highlight the About link when on the About page */
+  activePage?: 'home' | 'directory' | 'about'
   /** Optional callback invoked when the Foundr brand link is clicked */
   onBrandClick?: () => void
   /** Optional callback invoked when the Templates button is clicked */
@@ -13,15 +15,18 @@ export interface NavbarProps {
  * About link, and solid black Twitter link.
  */
 export function Navbar({
+  activePage = 'home',
   onBrandClick,
   onTemplatesClick,
   onAboutClick,
 }: NavbarProps) {
+  const isAboutActive = activePage === 'about'
+
   return (
     <nav className="httpster-nav" aria-label="Primary">
       <a
         className="httpster-nav-link httpster-nav-home px-3 font-bold tracking-tight text-[#111111] sm:px-6"
-        href="#top"
+        href="/"
         onClick={(e) => {
           if (onBrandClick) {
             e.preventDefault()
@@ -72,8 +77,13 @@ export function Navbar({
         />
 
         <a
-          className="httpster-nav-link px-3 text-[13px] font-semibold text-[#18181B] sm:px-5"
+          className={`httpster-nav-link px-3 text-[13px] font-semibold sm:px-5 ${
+            isAboutActive
+              ? 'bg-black/[0.06] text-[#111111]'
+              : 'text-[#18181B]'
+          }`}
           href="#about"
+          aria-current={isAboutActive ? 'page' : undefined}
           onClick={(e) => {
             if (onAboutClick) {
               e.preventDefault()
@@ -81,6 +91,12 @@ export function Navbar({
             }
           }}
         >
+          {isAboutActive && (
+            <span
+              className="mr-1.5 inline-block h-[5px] w-[5px] shrink-0 rounded-full bg-[#111111]"
+              aria-hidden="true"
+            />
+          )}
           About
         </a>
 
