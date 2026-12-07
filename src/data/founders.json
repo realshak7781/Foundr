@@ -597,5 +597,225 @@
     "location": "Whitefield, Bengaluru HQ",
     "remotePolicy": "In-office",
     "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "brenin-inc",
+    "contacts": [
+      {
+        "email": "suyog@brenin.co",
+        "label": "Suyog Bora (Co-Founder & CEO)"
+      },
+      {
+        "email": "sanjay@brenin.co",
+        "label": "Sanjay Jangid (Co-Founder & CTO)"
+      },
+      {
+        "email": "jangid.sanjay04@gmail.com",
+        "label": "Sanjay Jangid (Co-Founder & CTO)"
+      },
+      {
+        "email": "shubham@brenin.co",
+        "label": "Employee"
+      },
+      {
+        "email": "info@brenin.co",
+        "label": "General"
+      }
+    ],
+    "company": "Brenin Inc. (Brenin Technologies)",
+    "domain": "brenin.co",
+    "type": "Conversational AI Digital Humans (Amara — AI Chief People Officer / HR Automation) & Enterprise AI/IT Services",
+    "location": "Jaipur HQ (+ Jodhpur, Bengaluru & New Jersey USA)",
+    "remotePolicy": "Remote / In-office",
+    "experienceRequired": "0-1 YOE"
+  },
+  {
+    "id": "appicenter",
+    "contacts": [
+      {
+        "email": "romit@appicenter.in",
+        "label": "Romit Bhandari (Founder)"
+      },
+      {
+        "email": "info.appicenter@gmail.com",
+        "label": "General"
+      }
+    ],
+    "company": "Appicenter (AppiCenter AI)",
+    "domain": "appicenter.in",
+    "type": "Agentic AI on AWS for Automated Contract Risk Review, Legal Escalations & FinOps/Claims Reconciliation",
+    "location": "Bengaluru HQ (Mullur)",
+    "remotePolicy": "Remote",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "instawork",
+    "contacts": [
+      {
+        "email": "bdesai@instawork.com",
+        "label": "Employee"
+      },
+      {
+        "email": "c.ruggles@instawork.com",
+        "label": "Employee"
+      },
+      {
+        "email": "jglaser@instawork.com",
+        "label": "Employee"
+      },
+      {
+        "email": "help@instawork.com",
+        "label": "Support"
+      }
+    ],
+    "company": "Instawork (YC S15)",
+    "domain": "instawork.com",
+    "type": "Flexible Hourly Staffing Marketplace & Physical AI / Robotics Training Data (Instawork Robotics Labs)",
+    "location": "SF HQ + Bengaluru Engineering & Robotics Hub",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "decentro",
+    "contacts": [
+      {
+        "email": "pratik@decentro.tech",
+        "label": "Pratik Daudkhane (Co-Founder)"
+      },
+      {
+        "email": "seep.miglani@decentro.tech",
+        "label": "Employee"
+      },
+      {
+        "email": "ayushi.gupta@decentro.tech",
+        "label": "Employee"
+      },
+      {
+        "email": "hello@decentro.tech",
+        "label": "General"
+      }
+    ],
+    "company": "Decentro (YC '20)",
+    "domain": "decentro.tech",
+    "type": "Full-Stack FinTech & API Banking Infrastructure (Payments, Virtual Accounts, Escrow, Ledgers, KYC & AI Voice Collections via Neowise)",
+    "location": "Bengaluru (Indiranagar) + Gurugram, Mumbai & GIFT City",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "workongrid",
+    "contacts": [
+      {
+        "email": "udit@workongrid.com",
+        "label": "Udit Poddar (Co-Founder & CEO)"
+      },
+      {
+        "email": "aayush@workongrid.com",
+        "label": "Aayush Agrawal (Co-Founder & CTO)"
+      },
+      {
+        "email": "shaurya@workongrid.com",
+        "label": "Shaurya Poddar (Co-Founder & CMO)"
+      },
+      {
+        "email": "athmiya@workongrid.com",
+        "label": "Employee"
+      },
+      {
+        "email": "akshit.khajuria@workongrid.com",
+        "label": "Employee"
+      },
+      {
+        "email": "hello@workongrid.com",
+        "label": "General"
+      }
+    ],
+    "company": "WorkOnGrid (Grid)",
+    "domain": "workongrid.com",
+    "type": "AI-Native Operational Intelligence, Data Infrastructure & Agentic Automation for Global Utilities (Smart Meters, SCADA & Field Ops)",
+    "location": "HSR Layout, Bengaluru HQ",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "scikiq",
+    "contacts": [
+      {
+        "email": "gaurav@scikiq.com",
+        "label": "Gaurav Shinh (Founder & CEO)"
+      },
+      {
+        "email": "shinhgaurav@yahoo.com",
+        "label": "Gaurav Shinh (Founder & CEO)"
+      },
+      {
+        "email": "yachna.singh@scikiq.com",
+        "label": "Employee"
+      },
+      {
+        "email": "sales@scikiq.com",
+        "label": "Sales"
+      }
+    ],
+    "company": "SCIKIQ",
+    "domain": "scikiq.com",
+    "type": "AI-Native Enterprise Data Fabric, No-Code ETL/Data Integration (200+ Connectors), Semantic Context & AI Governance",
+    "location": "Gurugram HQ + London, Chicago & Dubai",
+    "remotePolicy": "Hybrid",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "nudgebee",
+    "contacts": [
+      {
+        "email": "shivpratap.singh@nudgebee.com",
+        "label": "Shiv Pratap Singh (Co-Founder & CTO)"
+      },
+      {
+        "email": "blue.4209211@gmail.com",
+        "label": "Shiv Pratap Singh (Co-Founder & CTO)"
+      },
+      {
+        "email": "contact@nudgebee.com",
+        "label": "General"
+      },
+      {
+        "email": "dev@nudgebee.com",
+        "label": "Dev"
+      }
+    ],
+    "company": "NudgeBee",
+    "domain": "nudgebee.com",
+    "type": "Agentic Ops & Automation for Cloud, SRE, FinOps, Kubernetes & Databases (Self-Hosted & SaaS)",
+    "location": "Pune HQ (Baner/Bavdhan)",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "aurva",
+    "contacts": [
+      {
+        "email": "krishna@aurva.io",
+        "label": "Krishna Bagadia (Co-Founder & CTO, ex-Meta)"
+      },
+      {
+        "email": "akshay.singhal@aurva.io",
+        "label": "Employee"
+      },
+      {
+        "email": "support@aurva.io",
+        "label": "Support"
+      },
+      {
+        "email": "business@aurva.io",
+        "label": "Business"
+      }
+    ],
+    "company": "Aurva",
+    "domain": "aurva.io",
+    "type": "Agentic AI Runtime Security, DSPM, Data Activity Monitoring (DAM) & AI Observability (AIOStack)",
+    "location": "Sunnyvale, CA HQ + HSR Layout, Bengaluru Eng Hub",
+    "remotePolicy": "In-office",
+    "experienceRequired": "1-2 YOE"
   }
 ]
