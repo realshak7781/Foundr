@@ -8,9 +8,9 @@ export interface FounderEntry {
   id: string
   contacts: FounderContact[]
   company: string
-  domain: string
+  domain: string | null
   type: string
-  location?: string
-  remotePolicy?: string
-  experienceRequired?: string
+  location?: string | null
+  remotePolicy?: string | null
+  experienceRequired?: string | null
 }

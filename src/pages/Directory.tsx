@@ -132,7 +132,9 @@ export function Directory() {
   }, [])
 
   const selectOptions = useMemo(() => {
-    const unique = (getter: (entry: FounderEntry) => string | undefined) =>
+    const unique = (
+      getter: (entry: FounderEntry) => string | null | undefined,
+    ) =>
       Array.from(
         new Set(
           initialEntries
@@ -163,7 +165,7 @@ export function Directory() {
       if (companyQuery) {
         const matchesCompany =
           entry.company.toLowerCase().includes(companyQuery) ||
-          entry.domain.toLowerCase().includes(companyQuery)
+          (entry.domain ?? '').toLowerCase().includes(companyQuery)
         if (!matchesCompany) return false
       }
 

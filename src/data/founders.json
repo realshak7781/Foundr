@@ -817,5 +817,223 @@
     "location": "Sunnyvale, CA HQ + HSR Layout, Bengaluru Eng Hub",
     "remotePolicy": "In-office",
     "experienceRequired": "1-2 YOE"
+  },
+  {
+    "id": "ixigo",
+    "contacts": [
+      {
+        "email": "Asmita.pant@travenues.com",
+        "label": "Asmita Pant (HR)"
+      }
+    ],
+    "company": "ixigo",
+    "domain": "ixigo.com",
+    "type": "Travel-Tech & AI Assistants (Publicly Listed)",
+    "location": "Gurugram (DLF Cyber City)",
+    "remotePolicy": null,
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "mercedes-benz-india",
+    "contacts": [
+      {
+        "email": "careers_mbil@mercedes-benz.com",
+        "label": "MBIL Talent Acquisition Team"
+      }
+    ],
+    "company": "Mercedes-Benz India",
+    "domain": "mercedes-benz.co.in",
+    "type": "Luxury Automotive & Top-End Vehicles (TEV) Commercial Ops",
+    "location": "Pune (Chakan)",
+    "remotePolicy": null,
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "amiti",
+    "contacts": [
+      {
+        "email": "Sameer.pasha@Amititech.com",
+        "label": "Sameer Pasha (Technical Recruiting)"
+      }
+    ],
+    "company": "Amiti",
+    "domain": "amiticonsulting.com",
+    "type": "IT Consulting, Software Solutions & AI Engineering",
+    "location": null,
+    "remotePolicy": "Remote",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "stytch",
+    "contacts": [
+      {
+        "email": "julianna@stytch.com",
+        "label": "Julianna Lamb (Co-Founder & CTO, ex-Plaid / VGS)"
+      },
+      {
+        "email": "cassandra@stytch.com",
+        "label": "Employee"
+      },
+      {
+        "email": "support@stytch.com",
+        "label": "Support"
+      }
+    ],
+    "company": "Stytch",
+    "domain": "stytch.com",
+    "type": "Developer-First Identity & Access Management (IAM), Passwordless Auth, Fraud Prevention & AI Agent / MCP Auth",
+    "location": "SF HQ",
+    "remotePolicy": "Remote",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "deccan-ai",
+    "contacts": [
+      {
+        "email": "rukesh@deccan.ai",
+        "label": "Rukesh Reddy (Founder & CEO, IIT Bombay / IIM Ahmedabad)"
+      },
+      {
+        "email": "vrushali@deccan.ai",
+        "label": "Employee"
+      },
+      {
+        "email": "careers@deccan.ai",
+        "label": "Careers"
+      }
+    ],
+    "company": "Deccan AI",
+    "domain": "deccan.ai",
+    "type": "Post-Training AI Data, Containerized RL Environments (STARK), Enterprise Agent Evals (Helix) & EnterpriseOS Agents",
+    "location": "Mountain View, CA HQ + Hyderabad Ops/Eng Hub",
+    "remotePolicy": "On-site",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "wingify",
+    "contacts": [
+      {
+        "email": "alix@wingify.com",
+        "label": "Alix de Sagazan (Co-Founder & CRO, ex-AB Tasty)"
+      },
+      {
+        "email": "careers@wingify.com",
+        "label": "Careers"
+      },
+      {
+        "email": "support@wingify.com",
+        "label": "Support"
+      }
+    ],
+    "company": "Wingify",
+    "domain": "wingify.com",
+    "type": "AI-Led Digital Experience Optimization, Experimentation, Personalization, Feature Management & Commerce Search/Recs (Wingz AI)",
+    "location": "New Delhi HQ (Pitampura) + 11 global offices",
+    "remotePolicy": "Remote-friendly",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "idfy",
+    "contacts": [
+      {
+        "email": "srishti.pande@idfy.com",
+        "label": "Employee"
+      },
+      {
+        "email": "srishtipande@gmail.com",
+        "label": "Employee"
+      },
+      {
+        "email": "aditi.kanatt@idfy.com",
+        "label": "Employee"
+      }
+    ],
+    "company": "IDfy",
+    "domain": "idfy.com",
+    "type": "Integrated Identity Verification & Digital TrustStack — Onboarding/Video KYC (OnboardIQ), AI Fraud/Risk (OneRisk), DPDP Privacy (Privy) & AI Agents",
+    "location": "Mumbai HQ + Bengaluru, Pune & Delhi",
+    "remotePolicy": "On-site / Hybrid",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "bluecopa",
+    "contacts": [
+      {
+        "email": "neel@bluecopa.com",
+        "label": "Nilotpal Chanda (Co-Founder & CBO)"
+      },
+      {
+        "email": "raghava@bluecopa.com",
+        "label": "Raghavendra Reddy (Co-Founder & COO)"
+      },
+      {
+        "email": "support@bluecopa.com",
+        "label": "Support"
+      }
+    ],
+    "company": "Bluecopa",
+    "domain": "bluecopa.com",
+    "type": "AI-Native Autonomous Finance Operations (FinOps), Continuous Reconciliation & Business Observability (Samyx AI — O2C, P2P, R2R)",
+    "location": "Hyderabad HQ + Bengaluru & Delhi",
+    "remotePolicy": "Onsite",
+    "experienceRequired": "0-2 years"
+  },
+  {
+    "id": "gobblecube",
+    "contacts": [
+      {
+        "email": "manas@gobblecube.ai",
+        "label": "Manas Gupta (Co-Founder & CEO, ex-Blinkit)"
+      },
+      {
+        "email": "contact@gobblecube.ai",
+        "label": "Contact"
+      }
+    ],
+    "company": "GobbleCube",
+    "domain": "gobblecube.ai",
+    "type": "Agentic AI Revenue & Growth Operating System for Consumer Brands (E-Commerce & Quick Commerce — Gobbs Edge, Boost, Flow, Discover & GobbsIQ)",
+    "location": "Gurugram HQ",
+    "remotePolicy": null,
+    "experienceRequired": "1-4 YOE (SWE), 2-6 YOE (Backend Eng)"
+  },
+  {
+    "id": "spike-ai",
+    "contacts": [
+      {
+        "email": "deepesh.kumar@getspike.co",
+        "label": "Deepesh Kumar (Co-Founder & CEO)"
+      },
+      {
+        "email": "denastro.deepesh@gmail.com",
+        "label": "Deepesh Kumar (Co-Founder & CEO)"
+      },
+      {
+        "email": "shrestha.pratik@getspike.co",
+        "label": "Shrestha Pratik (Co-Founder & CTO, ex-Meta GenAI)"
+      },
+      {
+        "email": "shrestha.antimatter.pratik@gmail.com",
+        "label": "Shrestha Pratik (Co-Founder & CTO, ex-Meta GenAI)"
+      },
+      {
+        "email": "hello@getspike.ai",
+        "label": "General"
+      },
+      {
+        "email": "privacy@getspike.co",
+        "label": "Privacy"
+      },
+      {
+        "email": "legal@getspike.co",
+        "label": "Legal"
+      }
+    ],
+    "company": "Spike AI",
+    "domain": "getspike.ai",
+    "type": "Autonomous Marketing Superintelligence & Closed-Loop Growth Platform (MAGI — Website CRO, SEO/AI Search, Paid Search & Content Optimization)",
+    "location": "San Jose / SF HQ + Bengaluru Main Eng Office (Indiranagar)",
+    "remotePolicy": "Remote-first",
+    "experienceRequired": "0-2 years"
   }
 ]
